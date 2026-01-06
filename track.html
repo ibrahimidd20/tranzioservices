@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Your Package | Tranzio Services</title>
+
+    <!-- CSS for Page Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <!--
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/index.css">
+    -->
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="/images/favicons/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/images/favicons/favicon.svg">
+    <link rel="shortcut icon" href="/images/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="/images/favicons/site.webmanifest">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="images/tz-logo.png" alt="Tranzio Logo">
+                    <span>TRANZIO</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="track.html" class="active">Track Package</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="portal.html" class="btn btn-primary" style="padding: 10px 20px; color: white;">Portal
+                        Login</a>
+                </div>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    
+
+    <div class="login-page"> <!-- Reusing the centered layout background -->
+        
+        <div class="portal-wrapper" style="grid-template-columns: 1fr; max-width: 600px;">
+            <div class="portal-right" style="text-align: center; padding: 50px;">
+                <div class="service-icon" style="margin: 0 auto 20px;">
+                    <i class="fas fa-search-location"></i>
+                </div>
+
+                <h2 style="color: var(--primary-color);">Track Your Shipment</h2>
+                <br/>
+                <p class="mb-4" style="color: #666;">Enter your tracking number below to get real-time status updates.
+                </p>
+
+                <div class="form-group mb-4" style="text-align: left;">
+                    <label>Tracking Number</label>
+                    <input type="text" id="trackInput" class="form-control" placeholder="e.g., TZ-123456"
+                        style="padding: 15px; font-size: 1.1rem;">
+                </div>
+                <br/>
+                <button id="trackBtn" class="btn btn-primary" style="width: 100%; font-size: 1.1rem;">Track
+                    Package</button>
+
+                <div id="trackResult" class="track-result" style="text-align: left;">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <h4 style="font-size: 1.2rem; margin: 0;">#TZ-8829</h4>
+                        <div class="status-badge status-transit" id="trackStatusBadge">In Transit</div>
+                    </div>
+                    <div style="background: #f8f9fa; padding: 15px; border-radius: 8px;">
+                        <p style="font-size: 0.95rem; margin-bottom: 5px;"><i class="fas fa-truck margin-right-2"></i>
+                            <span id="trackMsg">On vehicle for delivery.</span></p>
+                        <p style="font-size: 0.85rem; color: #888;">Updated: Just now</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">Tranzio</div>
+                    <p style="opacity: 0.7; margin-top: 20px;">Your trusted partner for reliable transportation and
+                        pristine cleaning services.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portal.html">Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Package Delivery</a></li>
+                        <li><a href="services.html">Office Cleaning</a></li>
+                        <li><a href="services.html">House Cleaning</a></li>
+                        <li><a href="services.html">Logistics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone mr-2"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@tranzioservices.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> 123 Business Rd, State, Zip</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Tranzio Services LLC. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

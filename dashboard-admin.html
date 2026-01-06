@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Tranzio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="dash-sidebar" style="background: var(--gradient-primary);">
+            <div class="logo mb-5" style="color: white; -webkit-text-fill-color: initial; background: transparent;">
+                TRANZIO ADMIN
+            </div>
+
+            <nav class="dash-nav">
+                <a href="#" class="active"><i class="fas fa-chart-pie margin-right-2"></i> Overview</a>
+                <a href="#"><i class="fas fa-users margin-right-2"></i> Staff Mgmt</a>
+                <a href="#"><i class="fas fa-clipboard-list margin-right-2"></i> Deliveries</a>
+                <a href="#"><i class="fas fa-file-contract margin-right-2"></i> Applications</a>
+                <!-- Logout anchored to bottom -->
+                <a href="index.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dash-main">
+            <h2 class="mb-4">Operations Overview</h2>
+
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <div class="stat-icon icon-blue"><i class="fas fa-truck"></i></div>
+                    <div>
+                        <h3 style="font-size: 2rem; margin-bottom: 0;">12</h3>
+                        <p style="color: #666; font-size: 0.9rem;">Active Drivers</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-orange"><i class="fas fa-broom"></i></div>
+                    <div>
+                        <h3 style="font-size: 2rem; margin-bottom: 0;">8</h3>
+                        <p style="color: #666; font-size: 0.9rem;">Cleaners on Site</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-green"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <h3 style="font-size: 2rem; margin-bottom: 0;">45</h3>
+                        <p style="color: #666; font-size: 0.9rem;">Tasks Completed</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                <!-- Live Activity Feed -->
+                <div>
+                    <h3 class="mb-3">Live Feed</h3>
+                    <div class="job-list">
+                        <div class="job-item">
+                            <div>
+                                <strong>Driver Mike</strong> confirmed delivery #TZ-9921
+                                <div style="font-size: 0.8rem; color: #888;">Just now</div>
+                            </div>
+                            <span class="status-badge status-delivered">Delivered</span>
+                        </div>
+                        <div class="job-item">
+                            <div>
+                                <strong>Cleaner Sarah</strong> checked in at 'Highrise Office'
+                                <div style="font-size: 0.8rem; color: #888;">15 mins ago</div>
+                            </div>
+                            <span class="status-badge status-transit">Active</span>
+                        </div>
+                        <div class="job-item">
+                            <div>
+                                <strong>Driver Tom</strong> picked up #TZ-5511
+                                <div style="font-size: 0.8rem; color: #888;">30 mins ago</div>
+                            </div>
+                            <span class="status-badge status-pending">Pickup</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Applications -->
+                <div>
+                    <h3 class="mb-3">New Applications</h3>
+                    <div class="job-list">
+                        <div class="job-item">
+                            <div>
+                                <strong>John Doe</strong> applied for Driver
+                                <div style="font-size: 0.8rem; color: #888;">Matches: 90%</div>
+                            </div>
+                            <button class="btn btn-outline"
+                                style="border-color: #ddd; color: #333; font-size: 0.8rem; padding: 5px 10px;">View
+                                Resume</button>
+                        </div>
+                        <div class="job-item">
+                            <div>
+                                <strong>Jane Smith</strong> applied for Cleaner
+                                <div style="font-size: 0.8rem; color: #888;">Matches: 85%</div>
+                            </div>
+                            <button class="btn btn-outline"
+                                style="border-color: #ddd; color: #333; font-size: 0.8rem; padding: 5px 10px;">View
+                                Resume</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

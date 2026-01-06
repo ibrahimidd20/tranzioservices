@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Dashboard | Tranzio</title>
+    
+    <!-- CSS for Page Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <!--
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/index.css">
+    -->
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="/images/favicons/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/images/favicons/favicon.svg">
+    <link rel="shortcut icon" href="/images/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="/images/favicons/site.webmanifest">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .dash-action-btn {
+            padding: 8px 16px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="dash-sidebar" style="background: var(--gradient-primary);">
+            <div class="logo mb-5" style="color: white; -webkit-text-fill-color: initial; background: transparent;">
+                TRANZIO DRIVER
+            </div>
+
+        <br/>
+
+            <nav class="dash-nav">
+                <a href="#" class="active"><i class="fas fa-box margin-right-2"></i> My Deliveries</a>
+                <a href="#"><i class="fas fa-history margin-right-2"></i> Completed</a>
+                <a href="#"><i class="fas fa-cog margin-right-2"></i> Settings</a>
+                <!-- Logout anchored to bottom via CSS -->
+                <a href="index.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </nav>
+        </aside>
+
+        
+        <!-- Main Content -->
+        <main class="dash-main">
+            
+            <header class="mb-5 flex justify-between items-center">
+                
+                <div>
+                    <h2>Hello, Driver Mike</h2>
+                    <p>You have 3 active deliveries today.</p>
+                </div>
+                <!-- Inline style for simple status badge since we aren't using Tailwind -->
+                <div class="stat-card" style="padding: 10px 20px; display: inline-flex; margin-top: 10px;">
+                    <div style="text-align: right;">
+                        <span style="display: block; font-weight: 700;">Online</span>
+                        <span style="font-size: 0.8rem; color: #28a745;">GPS Active</span>
+                    </div>
+                    <div style="width: 10px; height: 10px; background: #28a745; border-radius: 50%;"></div>
+                </div>
+            </header>
+
+            <h3 class="mb-3">Assigned Route</h3>
+                <br/>
+            <div class="job-list" id="deliveryList">
+                
+                <!-- Delivery Item 1 -->
+                <div class="job-item">
+                    <div>
+                        <h4 style="font-size: 1.1rem;">#TZ-8829 - Laptop Box</h4>
+                        <p style="font-size: 0.9rem; color: #666;"><i class="fas fa-map-pin"></i> 45 Ridge St &rarr; 100
+                            Main Blvd</p>
+                        <div style="margin-top: 5px;">
+                            <span class="status-badge status-pending">Pick Up</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary dash-action-btn" onclick="openDeliveryModal('TZ-8829')">View &
+                        Process</button>
+                </div>
+                <!-- Delivery Item 2 -->
+                <div class="job-item">
+                    <div>
+                        <h4 style="font-size: 1.1rem;">#TZ-9921 - Urgent Documents</h4>
+                        <p style="font-size: 0.9rem; color: #666;"><i class="fas fa-map-pin"></i> 12 Ocean Dr &rarr;
+                            City Hall</p>
+                        <div style="margin-top: 5px;">
+                            <span class="status-badge status-transit">In Transit</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary dash-action-btn"
+                        onclick="openDeliveryModal('TZ-9921', true)">Complete Delivery</button>
+                </div>
+            </div>
+
+            <br/>
+
+            <h3 class="mb-3 mt-5">Historical Notes</h3>
+            <div class="track-box">
+                <ul style="font-size: 0.9rem; color: #666;">
+                    <li class="mb-2"><strong>[10:30 AM]</strong> Reported heavy traffic on I-95.</li>
+                    <li><strong>[09:15 AM]</strong> Vehicle check completed. All good.</li>
+                </ul>
+            </div>
+        </main>
+    </div>
+
+    <!-- Confirm Delivery Modal -->
+    <div class="modal-overlay" id="deliveryModal">
+        <div class="modal-content">
+            
+            <h3 class="mb-3">Process Delivery <span id="modalOrderId" style="color: var(--primary-light);"></span></h3>
+            <br/>
+            <div class="form-group mb-3">
+                <label>Add Note (Timestamped)</label>
+                <textarea id="deliveryNote" class="form-control" rows="2"
+                    placeholder="e.g., Left at reception..."></textarea>
+            </div>
+
+            <div class="form-group mb-3">
+                <br/>
+                <label>Proof of Delivery (Photo)</label>
+                <button class="btn btn-outline"
+                    style="border-color: #ccc; color: #333; width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px;">
+                    <i class="fas fa-camera"></i> Capture Photo
+                </button>
+            </div>
+
+            <div class="form-group mb-4">
+                <br/>
+                <label>Customer Signature</label>
+                <canvas id="sig-canvas" width="400" height="150" style="width: 100%;"></canvas>
+                <div style="text-align: right; font-size: 0.8rem;">
+                    <a href="#" id="clearSig" style="color: red;">Clear</a>
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 10px;">
+                <button class="btn btn-primary" style="flex: 1;" onclick="completeTask()">Confirm Completion</button>
+                <button class="btn btn-outline" style="border-color: #ddd; color: #666;"
+                    onclick="closeModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Inline script for dashboard specific logic mock
+        const modal = document.getElementById('deliveryModal');
+
+        function openDeliveryModal(id, isDroppingOff = false) {
+            document.getElementById('modalOrderId').innerText = id;
+            modal.classList.add('active');
+        }
+
+        function closeModal() {
+            modal.classList.remove('active');
+        }
+
+        function completeTask() {
+            const btn = document.querySelector('#deliveryModal .btn-primary');
+            btn.innerText = 'Uploading Proof...';
+            setTimeout(() => {
+                alert('Delivery Confirmed! Proof uploaded.');
+                location.reload();
+            }, 1000);
+        }
+
+        // Signature Canvas Logic
+        const canvas = document.getElementById('sig-canvas');
+        const ctx = canvas.getContext('2d');
+        let painting = false;
+
+        function startPosition(e) { painting = true; draw(e); }
+        function finishedPosition() { painting = false; ctx.beginPath(); }
+        function draw(e) {
+            if (!painting) return;
+            const rect = canvas.getBoundingClientRect();
+            ctx.lineWidth = 2;
+            ctx.lineCap = 'round';
+            ctx.strokeStyle = '#000';
+
+            ctx.lineTo(e.clientX - rect.left, e.clientY - rect.top);
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.moveTo(e.clientX - rect.left, e.clientY - rect.top);
+        }
+
+        canvas.addEventListener('mousedown', startPosition);
+        canvas.addEventListener('mouseup', finishedPosition);
+        canvas.addEventListener('mousemove', draw);
+        document.getElementById('clearSig').addEventListener('click', () => {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+        });
+
+    </script>
+</body>
+
+</html>

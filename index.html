@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tranzio Services LLC | Premier Delivery & Cleaning</title>
+
+    <!-- CSS for Page Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <!--
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/index.css">
+    -->
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="/images/favicons/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/images/favicons/favicon.svg">
+    <link rel="shortcut icon" href="/images/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="/images/favicons/site.webmanifest">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="images/tz-logo.png" alt="Tranzio Logo">
+                    <span>TRANZIO</span>
+                </a>
+
+
+
+                <div class="nav-links">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="track.html">Track Package</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="portal.html" class="btn btn-primary" style="padding: 10px 20px; color: white;">Portal
+                        Login</a>
+                </div>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <div class="hero">
+        <!-- Slide 1 -->
+        <div class="slide active"
+            style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Fast & Reliable Delivery</h1>
+                    <p>From point A to point B, we ensure your packages arrive safely and on time. Experience the
+                        Tranzio difference.</p>
+                    <a href="#quote" class="btn btn-primary">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="slide"
+            style="background-image: url('https://images.unsplash.com/photo-1581578731117-104f2a763a81?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Professional Cleaning Services</h1>
+                    <p>Spotless results for your home or business. Our expert team leaves every corner satisfied.</p>
+                    <a href="#quote" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide"
+            style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Trusted & Affordable Cleaning Service</h1>
+                    <p>With a vast number of experienced and certified cleaning staff. We ensure your space is cleaned
+                        top to bottom with safe cleaning materials.</p>
+                    <a href="#quote" class="btn btn-primary">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-dots">
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+    </div>
+
+    <br />
+
+    <!-- Quote Request Section -->
+    <section class="quote-section" id="quote">
+        <div class="container">
+            <div class="quote-card">
+                <div class="quote-tabs">
+                    <button class="tab-btn active" data-tab="delivery"><i class="fas fa-truck-fast"></i> Delivery
+                        Quote</button>
+                    <button class="tab-btn" data-tab="cleaning"><i class="fas fa-broom"></i> Cleaning Quote</button>
+                </div>
+
+                <div class="quote-body">
+                    <!-- Delivery Form -->
+                    <div id="delivery" class="tab-content active">
+                        <h3 class="mb-4">Schedule a Delivery</h3>
+                        <p style="margin-bottom: 20px; color: #666;">Fill out the details below for an instant delivery
+                            estimate.</p>
+                        <form>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Pickup Location</label>
+                                    <input type="text" class="form-control" placeholder="Enter pickup address">
+                                </div>
+                                <div class="form-group">
+                                    <label>Drop-off Location</label>
+                                    <input type="text" class="form-control" placeholder="Enter destination address">
+                                </div>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Urgency / Timeline</label>
+                                    <select class="form-control">
+                                        <option>Standard (2-3 Days)</option>
+                                        <option>Express (Next Day)</option>
+                                        <option>Urgent (Same Day)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Package Size</label>
+                                    <select class="form-control">
+                                        <option>Small (Envelope/Pouch)</option>
+                                        <option>Medium (Box)</option>
+                                        <option>Large (Furniture/Pallet)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Request Delivery Quote</button>
+                        </form>
+                    </div>
+
+                    <!-- Cleaning Form -->
+                    <div id="cleaning" class="tab-content">
+                        <h3 class="mb-4">Book a Cleaning</h3>
+                        <p style="margin-bottom: 20px; color: #666;">Tell us about your space and when you need it
+                            cleaned.</p>
+                        <form>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Location / Address</label>
+                                    <input type="text" class="form-control" placeholder="Where do we need to clean?">
+                                </div>
+                                <div class="form-group">
+                                    <label>Date Requested</label>
+                                    <input type="date" class="form-control">
+                                </div>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Service Urgency</label>
+                                    <select class="form-control">
+                                        <option>Standard Schedule</option>
+                                        <option>Urgent / Deep Clean</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Property Type</label>
+                                    <select class="form-control">
+                                        <option>Residential</option>
+                                        <option>Commercial / Office</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Request Cleaning Quote</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Highlight -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Premium Services</h2>
+                <p>Tailored solutions designed to meet your specific needs with efficiency and care.</p>
+            </div>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>We guarantee safe and timely delivery of your goods. Our logistics network ensures efficiency
+                        from pickup to drop-off.</p>
+                    <a href="services.html" class="btn btn-outline" style="border-color: #eee; color: #333;">Learn
+                        More</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-sparkles"></i>
+                    </div>
+                    <h3>Deep Cleaning</h3>
+                    <p>Experience a new level of clean. Our professional cleaners use top-tier equipment to revitalize
+                        your space.</p>
+                    <a href="services.html" class="btn btn-outline" style="border-color: #eee; color: #333;">Learn
+                        More</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Our dedicated support team is always ready to assist you with tracking, scheduling, and any
+                        inquiries.</p>
+                    <a href="contact.html" class="btn btn-outline" style="border-color: #eee; color: #333;">Contact
+                        Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Careers Banner -->
+    <section
+        style="background: var(--gradient-overlay), url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-attachment: fixed; padding: 100px 0; text-align: center; color: white;">
+        <div class="container">
+            <h2 style="color: white; font-size: 3rem; margin-bottom: 20px;">We Are Hiring!</h2>
+            <p
+                style="font-size: 1.25rem; opacity: 0.9; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                Join the Tranzio family. We are looking for passionate Drivers and Cleaning Specialists to grow with us.
+            </p>
+            <a href="careers.html" class="btn btn-primary"
+                style="padding: 15px 40px; font-size: 1.1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">Apply Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">TRANZiO SERVICES L.L.C.</div>
+                    <p style="opacity: 0.7; margin-top: 20px;">Your trusted partner for reliable transportation and
+                        pristine cleaning services.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portal.html">Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Package Delivery</a></li>
+                        <li><a href="services.html">Office Cleaning</a></li>
+                        <li><a href="services.html">House Cleaning</a></li>
+                        <li><a href="services.html">Logistics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone mr-2"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@tranzioservices.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> 123 Business Rd, State, Zip</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Tranzio Services LLC. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

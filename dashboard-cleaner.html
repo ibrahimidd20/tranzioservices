@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cleaner Dashboard | Tranzio</title>
+
+    <!-- CSS for Page Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <!--
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/index.css">
+    -->
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="/images/favicons/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/images/favicons/favicon.svg">
+    <link rel="shortcut icon" href="/images/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="/images/favicons/site.webmanifest">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <!--
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="tz-logo.png" alt="Tranzio Logo">
+                    <span>TRANZIO</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="track.html">Track Package</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="contact.html" class="active">Contact</a>
+                    <a href="portal.html" class="btn btn-primary" style="padding: 10px 20px; color: white;">Portal
+                        Login</a>
+                </div>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <br/> -->
+
+    <!-- -->
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <!-- -->
+            <aside class="dash-sidebar" style="background: linear-gradient(135deg, #0077b6 0%, #00b4d8 100%);">
+            <div class="logo mb-5" style="color: white; -webkit-text-fill-color: initial; background: transparent;">
+                TRANZIO CLEAN
+            </div>
+
+            <nav class="dash-nav">
+                <a href="#" class="active"><i class="fas fa-broom margin-right-2"></i> My Gigs</a>
+                <a href="#"><i class="fas fa-check-square margin-right-2"></i> Completed</a>
+                <!-- Logout anchored to bottom -->
+                <a href="index.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dash-main">
+            <header class="mb-5">
+                <h2>Hello, Sarah</h2>
+                <br/>
+                <p>Cleanin' up the town, one spot at a time.</p>
+                </br>
+            </header>
+
+            <h3 class="mb-3">Today's Schedule</h3>
+            <br/>
+            <div class="job-list">
+                <div class="job-item">
+                    <div>
+                        <h4 style="font-size: 1.1rem;">Downtown Office Complex</h4>
+                        <p style="font-size: 0.9rem; color: #666;"><i class="fas fa-map-marker-alt"></i> 200 Business
+                            Rd, Floor 4</p>
+                        <p style="font-size: 0.9rem; color: #666;"><i class="fas fa-clock"></i> 9:00 AM - 12:00 PM</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="alert('Clocked In at 9:05 AM')"
+                        style="font-size: 0.85rem;">Check In</button>
+                </div>
+                <div class="job-item">
+                    <div>
+                        <h4 style="font-size: 1.1rem;">Residential Deep Clean</h4>
+                        <p style="font-size: 0.9rem; color: #666;"><i class="fas fa-map-marker-alt"></i> 14 Maple Drive
+                        </p>
+                        <p style="font-size: 0.9rem; color: #666;"><i class="fas fa-clock"></i> 2:00 PM - 5:00 PM</p>
+                    </div>
+                    <button class="btn btn-outline" style="color: #666; border-color: #ccc; font-size: 0.85rem;"
+                        disabled>Scheduled</button>
+                </div>
+            </div>
+
+            <div class="track-box mt-5">
+                <h4>Job Notes</h4>
+                <br/>
+                <div class="form-group mt-2">
+                    <textarea class="form-control" placeholder="Add observation for current job..."></textarea>
+                    <br/>
+                    <button class="btn btn-primary mt-2" style="padding: 8px 16px;">Save Note</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">Tranzio</div>
+                    <p style="opacity: 0.7; margin-top: 20px;">Your trusted partner for reliable transportation and
+                        pristine cleaning services.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portal.html">Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Package Delivery</a></li>
+                        <li><a href="services.html">Office Cleaning</a></li>
+                        <li><a href="services.html">House Cleaning</a></li>
+                        <li><a href="services.html">Logistics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone mr-2"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@tranzioservices.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> 123 Business Rd, State, Zip</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Tranzio Services LLC. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
